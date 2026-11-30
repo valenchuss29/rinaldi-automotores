@@ -2,26 +2,24 @@ const vehicles = [
   {name:"Volkswagen Amarok 2.0 CD TDI 140 CV Trendline",year:"2022",km:"180.000 km",price:"$31.000.000",category:"Pickups",photos:["amarok-20-trendline-2022-01.jpeg","amarok-20-trendline-2022-02.jpeg","amarok-20-trendline-2022-03.jpeg"]},
   {name:"Ford Ranger V6 XLS",year:"2026",km:"95,8 km",price:"$75.000.000",category:"Pickups",note:"Patentada · Llantas V6 Limited Plus",photos:["ranger-v6-xls-01.jpeg","ranger-v6-xls-02.jpeg","ranger-v6-xls-03.jpeg"]},
   {name:"Ford Ranger 3.0 CD 4x4 Limited+ AT 250 CV",year:"2024",km:"32.000 km",price:"USD 45.000",category:"Pickups",photos:["ranger-30-01.jpeg","ranger-30-02.jpeg","ranger-30-03.jpeg"]},
-  {name:"Renault Master Furgón L1H1 HDI",year:"2014",km:"150.000 km",price:"$34.000.000",category:"Utilitarios",photos:["renault-master-01.jpeg","renault-master-02.jpeg","renault-master-03.jpeg"]},
-  {name:"Volkswagen Polo 1.6 MSI Track",year:"2026",km:"0 km",price:"$34.000.000",category:"Autos",note:"+ fletes y formularios",photos:["volkswagen-polo-01.jpeg","volkswagen-polo-02.jpeg","volkswagen-polo-03.jpeg"]},
   {name:"BMW X6 3.0 xDrive 35i Pure Extravagance",year:"2018",km:"130.000 km",price:"USD 65.000",category:"Autos",photos:["bmw-x6-01.jpeg","bmw-x6-02.jpeg","bmw-x6-03.jpeg","bmw-x6-04.jpeg"]},
-  {name:"Renault Alaskan Intens Automática 4x2",year:"2024",km:"15.000 km",price:"$38.000.000",category:"Pickups",photos:["renault-alaskan-01.jpeg","renault-alaskan-02.jpeg","renault-alaskan-03.jpeg"]},
   {name:"Porsche Panamera Turbo",year:"2012",km:"57.000 km",price:"USD 180.000",category:"Autos",photos:["porsche-panamera-01.jpeg","porsche-panamera-02.jpeg","porsche-panamera-03.jpeg"]},
   {name:"Chevrolet S10 2.8 LS CD TDCI 200 CV 4x2",year:"2023",km:"38.000 km",price:"$37.000.000",category:"Pickups",photos:["chevrolet-s10-01.jpeg","chevrolet-s10-02.jpeg","chevrolet-s10-03.jpeg"]},
   {name:"Ford Ranger V6 Limited Plus",year:"2025",km:"400 km",price:"USD 59.000",category:"Pickups",photos:["ranger-v6-limited-01.jpeg","ranger-v6-limited-02.jpeg","ranger-v6-limited-03.jpeg"]},
-  {name:"BMW X5 35i",year:"2017",km:"140.000 km",price:"USD 54.000",category:"Autos",photos:["bmw-x5-01.jpeg","bmw-x5-02.jpeg","bmw-x5-03.jpeg"]},
   {name:"BMW 320i Sport",year:"2017",km:"95.000 km",price:"USD 26.500",category:"Autos",photos:["bmw-320i-sport-2017-01.jpg","bmw-320i-sport-2017-02.jpg","bmw-320i-sport-2017-03.png"]},
   {name:"Ford Territory 1.5 GTDI Trend Híbrida DHT",year:"2026",km:"700 km",price:"$55.000.000",category:"Autos",photos:["ford-territory-01.jpeg","ford-territory-02.jpeg","ford-territory-03.jpeg"]},
-  {name:"Fiat Fiorino Endurance 1.3 MT",year:"2026",km:"0 km",price:"$29.500.000",category:"Utilitarios",note:"+ Patentamiento (FyF)",photos:["fiat-fiorino-01.jpg","fiat-fiorino-02.jpg","fiat-fiorino-03.jpg"]},
   {name:"Ford Everest 2.3 GTDI EcoBoost Titanium 4x4 AT",year:"2026",km:"7.500 km",price:"$90.000.000",category:"Autos",photos:["ford-everest-2026-01.jpg","ford-everest-2026-02.jpg","ford-everest-2026-03.jpg"]},
-  {name:"Volkswagen Amarok Comfortline 4x4 Automática V6 3.0L 258 CV",year:"2021",km:"160.000 km",price:"$45.000.000",category:"Pickups",photos:["amarok-v6-comfortline-2021-01.jpg","amarok-v6-comfortline-2021-02.jpg","amarok-v6-comfortline-2021-03.jpg"]},
   {name:"Ford Ranger Raptor",year:"2025",km:"16.000 km",price:"USD 79.000",category:"Pickups",photos:["ranger-raptor-2025-01.jpeg","ranger-raptor-2025-02.jpeg","ranger-raptor-2025-03.jpeg"]},
   {name:"Chery Tiggo 7 Pro Hybrid",year:"2026",km:"5.000 km",price:"$46.000.000",category:"Autos",photos:["chery-tiggo-7-pro-01.jpeg","chery-tiggo-7-pro-02.jpeg","chery-tiggo-7-pro-03.jpeg"]},
-  {name:"Fiat Toro Freedom 2.0 4x2",year:"2017",km:"113.000 km",price:"$18.000.000",category:"Pickups",photos:["fiat-toro-freedom-01.jpeg","fiat-toro-freedom-02.jpeg","fiat-toro-freedom-03.jpeg"]},
   {name:"BYD Dolphin Mini GS",year:"2026",km:"50 km",price:"USD 26.000",category:"Autos",note:"+ Patentamiento",photos:["byd-dolphin-mini-gs-01.jpg","byd-dolphin-mini-gs-02.jpg","byd-dolphin-mini-gs-03.jpg"]},
   {name:"Porsche Cayenne",year:"2019",km:"47.000 km",price:"USD 95.000",category:"Autos",photos:["porsche-cayenne-2019-01.jpeg","porsche-cayenne-2019-02.jpeg","porsche-cayenne-2019-03.jpeg"]},
   {name:"Mercedes-Benz Clase GLE Sport 4Matic",year:"2019",km:"116.000 km",price:"USD 70.000",category:"Autos",photos:["mercedes-gle-sport-2019-01.jpeg","mercedes-gle-sport-2019-02.jpeg","mercedes-gle-sport-2019-03.jpeg"]},
-  {name:"Ford Ranger V6 Limited+",year:"2023",km:"55.000 km",price:"USD 42.000",category:"Pickups",photos:["ford-ranger-v6-limited-2023-01.jpeg","ford-ranger-v6-limited-2023-02.jpeg","ford-ranger-v6-limited-2023-03.jpeg"]}
+  {name:"Ford Ranger V6 Limited+",year:"2023",km:"55.000 km",price:"USD 42.000",category:"Pickups",photos:["ford-ranger-v6-limited-2023-01.jpeg","ford-ranger-v6-limited-2023-02.jpeg","ford-ranger-v6-limited-2023-03.jpeg"]},
+  {name:"Volkswagen Amarok Comfortline 4x4 Automática V6 3.0L 258 CV",year:"2018",km:"151.000 km",price:"$38.000.000",category:"Pickups",photos:["amarok-v6-comfortline-2018-01.jpeg","amarok-v6-comfortline-2018-02.jpeg","amarok-v6-comfortline-2018-03.jpeg"]},
+  {name:"Volkswagen Up! 1.0 MPI",year:"2015",km:"140.000 km",price:"$13.000.000",category:"Autos",photos:["volkswagen-up-2015-01.jpeg","volkswagen-up-2015-02.jpeg","volkswagen-up-2015-03.jpeg"]},
+  {name:"Chevrolet Tracker LT 1.2 Turbo A/T",year:"2026",km:"14.500 km",price:"$35.000.000",category:"Autos",photos:["chevrolet-tracker-2026-01.jpeg","chevrolet-tracker-2026-02.jpeg","chevrolet-tracker-2026-03.jpeg"]},
+  {name:"Peugeot 308 Feline HDI",year:"2013",km:"170.000 km",price:"$13.000.000",category:"Autos",photos:["peugeot-308-feline-hdi-2013-01.jpeg","peugeot-308-feline-hdi-2013-02.jpeg","peugeot-308-feline-hdi-2013-03.jpeg","peugeot-308-feline-hdi-2013-04.jpeg"]},
+  {name:"Volkswagen Amarok 2.0L TDI 140 CV 4x2 348",year:"2016",km:"173.000 km",price:"$26.000.000",category:"Pickups",photos:["amarok-20-tdi-2016-01.jpeg","amarok-20-tdi-2016-02.jpeg","amarok-20-tdi-2016-03.jpeg","amarok-20-tdi-2016-04.jpeg"]}
 ];
 
 const categories = ["Todos", "Autos", "Pickups", "Utilitarios", "Motos"];
