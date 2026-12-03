@@ -23,7 +23,9 @@ const vehicles = [
   {name:"Renault Kangoo Confort DCI 2PLC",year:"2015",km:"160.000 km",price:"$13.000.000",category:"Utilitarios",photos:["renault-kangoo-2015-01.jpeg","renault-kangoo-2015-02.jpeg","renault-kangoo-2015-03.jpeg"]},
   {name:"Ford Maverick Tremor 2.0L 4WD",year:"2025",km:"13.000 km",price:"USD 42.000",category:"Pickups",photos:["ford-maverick-tremor-2025-01.jpeg","ford-maverick-tremor-2025-02.jpeg","ford-maverick-tremor-2025-03.jpeg"]},
   {name:"BMW 118i Sport",year:"2018",km:"116.000 km",price:"USD 26.000",category:"Autos",photos:["bmw-118i-sport-2018-01.jpeg","bmw-118i-sport-2018-02.jpeg","bmw-118i-sport-2018-03.jpeg"]},
-  {name:"Mini Cooper S",year:"2013",km:"100.000 km",price:"USD 16.000",category:"Autos",photos:["mini-cooper-s-2013-01.jpeg","mini-cooper-s-2013-02.jpeg","mini-cooper-s-2013-03.jpeg"]}
+  {name:"Mini Cooper S",year:"2013",km:"100.000 km",price:"USD 16.000",category:"Autos",photos:["mini-cooper-s-2013-01.jpeg","mini-cooper-s-2013-02.jpeg","mini-cooper-s-2013-03.jpeg"]},
+  {name:"Volkswagen Polo 1.6 MSI Track",year:"2026",km:"0 km",price:"$35.000.000",category:"Autos",photos:["volkswagen-polo-track-2026-01.jpeg","volkswagen-polo-track-2026-02.jpeg","volkswagen-polo-track-2026-03.jpeg"]},
+  {name:"Volkswagen Tiguan 1.4 TSI DSG",year:"2018",km:"86.000 km",price:"USD 20.000",category:"Autos",photos:["volkswagen-tiguan-2018-01.jpeg","volkswagen-tiguan-2018-02.jpeg","volkswagen-tiguan-2018-03.jpeg"]}
 ];
 
 const categories = ["Todos", "Autos", "Pickups", "Utilitarios", "Motos"];
