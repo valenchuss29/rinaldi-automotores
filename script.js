@@ -1,5 +1,4 @@
 const vehicles = [
-  {name:"Volkswagen Amarok 2.0 CD TDI 140 CV Trendline",year:"2022",km:"180.000 km",price:"$31.000.000",category:"Pickups",photos:["amarok-20-trendline-2022-01.jpeg","amarok-20-trendline-2022-02.jpeg","amarok-20-trendline-2022-03.jpeg"]},
   {name:"Ford Ranger V6 XLS",year:"2026",km:"95,8 km",price:"$75.000.000",category:"Pickups",note:"Patentada · Llantas V6 Limited Plus",photos:["ranger-v6-xls-01.jpeg","ranger-v6-xls-02.jpeg","ranger-v6-xls-03.jpeg"]},
   {name:"Ford Ranger 3.0 CD 4x4 Limited+ AT 250 CV",year:"2024",km:"46.000 km",price:"USD 45.000",category:"Pickups",photos:["ranger-30-01.jpeg","ranger-30-02.jpeg","ranger-30-03.jpeg"]},
   {name:"BMW X6 3.0 xDrive 35i Pure Extravagance",year:"2018",km:"130.000 km",price:"USD 65.000",category:"Autos",photos:["bmw-x6-01.jpeg","bmw-x6-02.jpeg","bmw-x6-03.jpeg","bmw-x6-04.jpeg"]},
@@ -17,15 +16,13 @@ const vehicles = [
   {name:"Ford Ranger V6 Limited+",year:"2023",km:"55.000 km",price:"USD 42.000",category:"Pickups",photos:["ford-ranger-v6-limited-2023-01.jpeg","ford-ranger-v6-limited-2023-02.jpeg","ford-ranger-v6-limited-2023-03.jpeg"]},
   {name:"Volkswagen Amarok Comfortline 4x4 Automática V6 3.0L 258 CV",year:"2018",km:"151.000 km",price:"$38.000.000",category:"Pickups",photos:["amarok-v6-comfortline-2018-01.jpeg","amarok-v6-comfortline-2018-02.jpeg","amarok-v6-comfortline-2018-03.jpeg"]},
   {name:"Volkswagen Up! 1.0 MPI",year:"2015",km:"140.000 km",price:"$13.000.000",category:"Autos",photos:["volkswagen-up-2015-01.jpeg","volkswagen-up-2015-02.jpeg","volkswagen-up-2015-03.jpeg"]},
-  {name:"Chevrolet Tracker LT 1.2 Turbo A/T",year:"2026",km:"14.500 km",price:"$35.000.000",category:"Autos",photos:["chevrolet-tracker-2026-01.jpeg","chevrolet-tracker-2026-02.jpeg","chevrolet-tracker-2026-03.jpeg"]},
   {name:"Peugeot 308 Feline HDI",year:"2013",km:"170.000 km",price:"$13.000.000",category:"Autos",photos:["peugeot-308-feline-hdi-2013-01.jpeg","peugeot-308-feline-hdi-2013-02.jpeg","peugeot-308-feline-hdi-2013-03.jpeg","peugeot-308-feline-hdi-2013-04.jpeg"]},
   {name:"Volkswagen Amarok 2.0L TDI 140 CV 4x2 348",year:"2016",km:"173.000 km",price:"$26.000.000",category:"Pickups",photos:["amarok-20-tdi-2016-01.jpeg","amarok-20-tdi-2016-02.jpeg","amarok-20-tdi-2016-03.jpeg","amarok-20-tdi-2016-04.jpeg"]},
-  {name:"Renault Kangoo Confort DCI 2PLC",year:"2015",km:"160.000 km",price:"$13.000.000",category:"Utilitarios",photos:["renault-kangoo-2015-01.jpeg","renault-kangoo-2015-02.jpeg","renault-kangoo-2015-03.jpeg"]},
   {name:"Ford Maverick Tremor 2.0L 4WD",year:"2025",km:"13.000 km",price:"USD 42.000",category:"Pickups",photos:["ford-maverick-tremor-2025-01.jpeg","ford-maverick-tremor-2025-02.jpeg","ford-maverick-tremor-2025-03.jpeg"]},
   {name:"BMW 118i Sport",year:"2018",km:"116.000 km",price:"USD 26.000",category:"Autos",photos:["bmw-118i-sport-2018-01.jpeg","bmw-118i-sport-2018-02.jpeg","bmw-118i-sport-2018-03.jpeg"]},
   {name:"Mini Cooper S",year:"2013",km:"100.000 km",price:"USD 16.000",category:"Autos",photos:["mini-cooper-s-2013-01.jpeg","mini-cooper-s-2013-02.jpeg","mini-cooper-s-2013-03.jpeg"]},
-  {name:"Volkswagen Polo 1.6 MSI Track",year:"2026",km:"0 km",price:"$35.000.000",category:"Autos",photos:["volkswagen-polo-track-2026-01.jpeg","volkswagen-polo-track-2026-02.jpeg","volkswagen-polo-track-2026-03.jpeg"]},
-  {name:"Volkswagen Tiguan 1.4 TSI DSG",year:"2018",km:"86.000 km",price:"USD 20.000",category:"Autos",photos:["volkswagen-tiguan-2018-01.jpeg","volkswagen-tiguan-2018-02.jpeg","volkswagen-tiguan-2018-03.jpeg"]}
+  {name:"Peugeot 2008 1.6 THP automática",year:"2020",km:"68.000 km",price:"$23.000.000",category:"Autos",photos:["peugeot-2008-frente.jpeg","peugeot-2008-trasera.jpeg","peugeot-2008-interior.jpeg"]},
+  {name:"Toyota SW4 GR-S",year:"2026",km:"6.500 km",price:"USD 65.000",category:"Autos",photos:["toyota-sw4-grs-frente.jpeg","toyota-sw4-grs-trasera.jpeg","toyota-sw4-grs-interior.jpeg"]}
 ];
 
 const categories = ["Todos", "Autos", "Pickups", "Utilitarios", "Motos"];
@@ -77,5 +74,6 @@ searchInput.addEventListener("input", event => { query = event.target.value; ren
 document.querySelector("#galleryClose").addEventListener("click", closeGallery);
 gallery.addEventListener("click", event => { if (event.target === gallery) closeGallery(); });
 document.addEventListener("keydown", event => { if (event.key === "Escape" && !gallery.hidden) closeGallery(); });
+document.querySelector("#stockTotal").textContent = vehicles.length;
 renderFilters();
 renderVehicles();
